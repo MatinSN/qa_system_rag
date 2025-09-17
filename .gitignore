@@ -1,0 +1,62 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Environment variables
+*.env
+.env.*
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+*.cover
+coverage.xml
+
+# MyPy / Pylint / Ruff
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.ruff_cache/
+
+# FastAPI + Uvicorn logs
+*.log
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Docker
+docker-compose.override.yml
+.docker/
+*.pid
+
+# SQLite (if used)
+*.db
+*.sqlite3
+
+# Mac / Linux / Windows system files
+.DS_Store
+Thumbs.db
